@@ -2,9 +2,11 @@ public class Card {
     private String suit;
     private String rank;
 
-    public Card(String suit, String rank) {
+
+    public Card() {
         this.suit = suit;
         this.rank = rank;
+
     }
 
     public String getSuit() {
@@ -17,5 +19,4 @@ public class Card {
     public String toString() {
         return rank + suit;
     }
-
 }
